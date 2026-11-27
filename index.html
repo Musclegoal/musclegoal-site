@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MuscleGoal — Gym Workout Tracker with MG Coach</title>
+<meta name="description" content="Lift weights. Log sets. Build muscle. MG Coach plans your next workout, a timer keeps your rest steady, and volume shows how much work you really did. Free on iPhone and Android.">
+<link rel="canonical" href="https://musclegoal.com/">
+<link rel="alternate" hreflang="en" href="https://musclegoal.com/">
+<link rel="alternate" hreflang="ru" href="https://musclegoal.com/ru/">
+<link rel="alternate" hreflang="x-default" href="https://musclegoal.com/">
+<script>
+  // First visit to "/" from a Russian-language phone → /ru/ (keeps ?utm_… and #…). A choice made in the switcher wins.
+  (function () {
+    var pick = null;
+    try { pick = localStorage.getItem("mg-lang"); } catch (e) {}
+    if (!pick) {
+      var langs = navigator.languages || [navigator.language || ""];
+      for (var i = 0; i < langs.length; i++) {
+        var l = String(langs[i]).toLowerCase();
+        if (l.indexOf("ru") === 0) { pick = "ru"; break; }
+        if (l.indexOf("en") === 0) { pick = "en"; break; }
+      }
+    }
+    if (pick === "ru") location.replace("/ru/" + location.search + location.hash);
+  })();
+</script>
+<meta name="theme-color" content="#111317">
+<meta name="apple-itunes-app" content="app-id=6754552128">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/Rubik-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/style.css?v=12">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MuscleGoal">
+<meta property="og:url" content="https://musclegoal.com/">
+<meta property="og:title" content="MuscleGoal — Lift weights. Log sets. Build muscle.">
+<meta property="og:description" content="Gym workout tracker with MG Coach. Free on iPhone and Android.">
+<meta property="og:image" content="https://musclegoal.com/og-en.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://musclegoal.com/#org",
+   "name": "MuscleGoal",
+   "url": "https://musclegoal.com/",
+   "logo": "https://musclegoal.com/icon-512.png",
+   "email": "support@musclegoal.com"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://musclegoal.com/#site",
+   "url": "https://musclegoal.com/",
+   "name": "MuscleGoal",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://musclegoal.com/#org"
+   }
+  },
+  {
+   "@type": "MobileApplication",
+   "name": "MuscleGoal",
+   "url": "https://musclegoal.com/",
+   "description": "Gym workout tracker for building muscle. Log sets in the workout player, MG Coach plans your next workout around the muscles that have recovered, a rest timer for every exercise, goals per muscle with plan vs. done, and volume compared with your usual. Free, with no limits, on iPhone and Android.",
+   "image": "https://musclegoal.com/og-en.png",
+   "applicationCategory": "HealthApplication",
+   "applicationSubCategory": "Workout tracker",
+   "operatingSystem": "iOS, Android",
+   "inLanguage": [
+    "en",
+    "ru"
+   ],
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "installUrl": [
+    "https://apps.apple.com/app/id6754552128",
+    "https://play.google.com/store/apps/details?id=com.muscle_goal"
+   ],
+   "sameAs": [
+    "https://apps.apple.com/app/id6754552128",
+    "https://play.google.com/store/apps/details?id=com.muscle_goal"
+   ],
+   "publisher": {
+    "@id": "https://musclegoal.com/#org"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "inLanguage": "en",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is MuscleGoal really free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Every feature is free, with no limits on workouts, exercises or history."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need gym experience?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. MG Coach can put a workout together for you, or you can build your own from the exercise library."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What are volume and “your usual”?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Volume is weight × reps added up over all sets of an exercise. “Your usual” is what you normally do on that exercise, so you can see whether today was more, the same or less work."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Kilograms or pounds?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Both — switch units in the settings."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+
+<header class="header wrap">
+  <details class="lang-menu">
+    <summary aria-label="Language"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>EN</span></summary>
+    <nav class="lang-menu__list" aria-label="Language">
+      <a href="/" hreflang="en" lang="en" data-lang="en" aria-current="page">English<svg class="lang-menu__check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></a>
+      <a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a>
+    </nav>
+  </details>
+</header>
+
+<main class="page wrap">
+  <section class="hero">
+    <div class="app-id">
+      <img src="/assets/img/logo.svg" alt="MuscleGoal" width="147" height="86">
+    </div>
+    <h1>Lift&nbsp;weights. Log&nbsp;sets. <em>Build&nbsp;muscle.</em></h1>
+    <ul class="guesses" aria-label="No more guessing">
+      <li>What do I do today?</li>
+      <li>How long do I rest?</li>
+      <li>Am I making progress?</li>
+    </ul>
+    <p class="lead">MG Coach plans your next workout, a timer keeps your rest steady, and volume shows how much work you really did.</p>
+    <div class="stores" id="download">
+      <a class="badge" href="https://apps.apple.com/app/id6754552128" target="_blank" rel="noopener"><img src="/assets/img/badges/app-store-en.svg" alt="Download on the App Store" width="150" height="50"></a>
+      <a class="badge" href="https://play.google.com/store/apps/details?id=com.muscle_goal" target="_blank" rel="noopener"><img src="/assets/img/badges/google-play-en.png" alt="Get it on Google Play" width="168" height="50"></a>
+    </div>
+    <p class="note">Free, with no limits · iPhone and Android</p>
+  </section>
+
+  <section class="shots" aria-label="App screenshots">
+    <div class="gallery" tabindex="0">
+      <img src="/assets/img/shots/en-1.jpg" alt="Every set under control: the workout player with a volume bar and rest timer" width="200" height="435">
+      <img src="/assets/img/shots/en-2.jpg" alt="A rest timer for every exercise" width="200" height="435" loading="lazy">
+      <img src="/assets/img/shots/en-3.jpg" alt="Grow what matters to you: goals on a muscle figure" width="200" height="435" loading="lazy">
+      <img src="/assets/img/shots/en-4.jpg" alt="A workout for your muscles: rest days for each muscle" width="200" height="435" loading="lazy">
+      <img src="/assets/img/shots/en-5.jpg" alt="A ready plan in seconds" width="200" height="435" loading="lazy">
+      <img src="/assets/img/shots/en-6.jpg" alt="Plan vs. done, every week" width="200" height="435" loading="lazy">
+      <img src="/assets/img/shots/en-7.jpg" alt="Your whole plan in one calendar" width="200" height="435" loading="lazy">
+      <img src="/assets/img/shots/en-8.jpg" alt="See every exercise grow: charts and records" width="200" height="435" loading="lazy">
+    </div>
+    <button type="button" class="gallery-btn gallery-btn--prev" data-dir="-1" aria-label="Previous screenshot" disabled><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button type="button" class="gallery-btn gallery-btn--next" data-dir="1" aria-label="Next screenshot"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    <div class="dots" aria-hidden="true"><span class="is-active"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  </section>
+
+  <ul class="features">
+    <li class="feature"><a href="#coach">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#8FA0FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg>
+      <h2>MG Coach builds your workout</h2>
+      <p>Around the muscles that have recovered</p>
+    </a></li>
+    <li class="feature"><a href="#timer">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#8FA0FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg>
+      <h2>A rest timer for every exercise</h2>
+      <p>Sound and vibration, supersets made easy</p>
+    </a></li>
+    <li class="feature"><a href="#goals">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#8FA0FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg>
+      <h2>Goals and plan vs. done</h2>
+      <p>Sets per muscle, week by week</p>
+    </a></li>
+    <li class="feature"><a href="#volume">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#8FA0FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18M6 16v-4M11 16V7M16 16v-6M20 16V4"/></svg>
+      <h2>Volume and personal records</h2>
+      <p>Going up, holding or dropping</p>
+    </a></li>
+  </ul>
+</main>
+
+<section class="more wrap" aria-labelledby="inside">
+  <h2 id="inside">What’s inside</h2>
+  <div class="blocks">
+    <article class="block" id="player">
+      <img src="/assets/img/shots/en-1.jpg" alt="" width="200" height="435" loading="lazy">
+      <div><h3>Every set under control</h3><p>Log weight and reps as you go. The volume bar shows how much work is already done.</p></div>
+    </article>
+    <article class="block" id="timer">
+      <img src="/assets/img/shots/en-2.jpg" alt="" width="200" height="435" loading="lazy">
+      <div><h3>Rest that stays on track</h3><p>Every exercise has its own rest time. Sound and vibration tell you when to start the next set — supersets included.</p></div>
+    </article>
+    <article class="block" id="goals">
+      <img src="/assets/img/shots/en-3.jpg" alt="" width="200" height="435" loading="lazy">
+      <div><h3>Goals for every muscle</h3><p>Pick on a muscle figure what you want to build and set how many sets each muscle should get per week.</p></div>
+    </article>
+    <article class="block" id="coach">
+      <img src="/assets/img/shots/en-5.jpg" alt="" width="200" height="435" loading="lazy">
+      <div><h3>Your next workout in seconds</h3><p>MG Coach picks exercises for the muscles that have recovered and takes the number of sets from your own history.</p></div>
+    </article>
+    <article class="block" id="plan">
+      <img src="/assets/img/shots/en-6.jpg" alt="" width="200" height="435" loading="lazy">
+      <div><h3>Plan vs. done, every week</h3><p>See how many sets each muscle got this week against your goal.</p></div>
+    </article>
+    <article class="block" id="volume">
+      <img src="/assets/img/shots/en-8.jpg" alt="" width="200" height="435" loading="lazy">
+      <div><h3>See how much work you really did</h3><p>Volume is weight × reps over all sets. Compare it with your usual for each exercise — more, the same or less — even when the top weight didn’t change. Personal records are saved too.</p></div>
+    </article>
+  </div>
+</section>
+
+<section class="faq wrap" aria-labelledby="faq">
+  <h2 id="faq">Questions</h2>
+  <div class="faq__list">
+    <details><summary>Is MuscleGoal really free?</summary><p>Yes. Every feature is free, with no limits on workouts, exercises or history.</p></details>
+    <details><summary>Do I need gym experience?</summary><p>No. MG Coach can put a workout together for you, or you can build your own from the exercise library.</p></details>
+    <details><summary>What are volume and “your usual”?</summary><p>Volume is weight × reps added up over all sets of an exercise. “Your usual” is what you normally do on that exercise, so you can see whether today was more, the same or less work.</p></details>
+    <details><summary>Kilograms or pounds?</summary><p>Both — switch units in the settings.</p></details>
+  </div>
+</section>
+
+<section class="cta wrap">
+  <p class="cta__free">Free. No limits.</p>
+  <h2>Start your first workout today.</h2>
+  <div class="stores">
+      <a class="badge" href="https://apps.apple.com/app/id6754552128" target="_blank" rel="noopener"><img src="/assets/img/badges/app-store-en.svg" alt="Download on the App Store" width="150" height="50" loading="lazy"></a>
+      <a class="badge" href="https://play.google.com/store/apps/details?id=com.muscle_goal" target="_blank" rel="noopener"><img src="/assets/img/badges/google-play-en.png" alt="Get it on Google Play" width="168" height="50" loading="lazy"></a>
+  </div>
+  <p class="note">iPhone and Android</p>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <a href="https://server.musclegoal.com/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a>
+    <a href="https://server.musclegoal.com/delete-account/" target="_blank" rel="noopener">Delete account</a>
+    <a href="mailto:support@musclegoal.com">support@musclegoal.com</a>
+    <small>© 2026 MuscleGoal</small>
+  </div>
+</footer>
+
+<div class="sticky">
+  <img src="/assets/img/icon-192.png" alt="" width="48" height="48">
+  <div class="sticky__text"><b>MuscleGoal</b><span>Free</span></div>
+  <a class="sticky__btn" href="#download">Download</a>
+</div>
+
+<script src="/assets/js/main.js?v=12" defer></script>
+</body>
+</html>

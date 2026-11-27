@@ -1,0 +1,33 @@
+# MuscleGoal
+
+> MuscleGoal is a free gym workout tracker for iPhone and Android, made for people who lift weights to build muscle and train on their own, without a personal trainer. Free, with no limits on workouts, exercises or history. Available in English and Russian.
+
+Slogan: Lift weights. Log sets. Build muscle.
+
+## What the app does
+
+- Workout player: log weight and reps for every set as you go; a volume bar shows how much work is already done.
+- Rest timer for every exercise: each exercise has its own rest time; sound and vibration tell you when to start the next set, supersets included.
+- MG Coach: builds your next workout around the muscles that have recovered and takes the number of sets from your own history.
+- Goals for every muscle: pick on a muscle figure what you want to build and set how many sets each muscle should get per week.
+- Plan vs. done: see how many sets each muscle got this week against your goal.
+- Volume and personal records: volume is weight × reps over all sets; it is compared with your usual for each exercise (more, the same or less), so you see how much work you really did, not just the heaviest weight.
+- Exercise library and your own workouts; kilograms or pounds.
+
+## Who it is for
+
+People who go to the gym regularly, train without a coach and want to build muscle (not weight loss). They want to stop keeping workouts in their head: what to do today, how long to rest, whether they are making progress.
+
+## Links
+
+- [Website (English)](https://musclegoal.com/)
+- [Website (Russian)](https://musclegoal.com/ru/)
+- [App Store](https://apps.apple.com/app/id6754552128)
+- [Google Play](https://play.google.com/store/apps/details?id=com.muscle_goal)
+- [Privacy Policy](https://server.musclegoal.com/privacy-policy/)
+- [Delete account](https://server.musclegoal.com/delete-account/)
+- Support: support@musclegoal.com
+
+## На русском
+
+MuscleGoal — бесплатный дневник тренировок в зале для iPhone и Android, для тех, кто сам ходит в зал и набирает мышцы. Без лимитов. Плеер для записи подходов, таймер отдыха у каждого упражнения, MG Coach собирает следующую тренировку под восстановившиеся мышцы, цели по мышцам и план-факт, объём в сравнении с вашим «обычно». Слоган: «Тренируйтесь. Записывайте подходы. Стройте тело.» Сайт: https://musclegoal.com/ru/
