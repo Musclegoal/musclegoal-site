@@ -18,7 +18,7 @@
   --muted: #8A97B8;
   --strike: #F18343;
   --line: rgba(255, 255, 255, .08);
-  --frame: rgba(255, 255, 255, .24); /* screenshot edge: shots share the page background */
+  --frame: #23232D; /* screenshot edge = the phone outline inside the shots */
   --gutter: 20px;
   color-scheme: dark;
 }
@@ -88,7 +88,7 @@ h1 em { font-style: normal; color: var(--accent); }
 .gallery::-webkit-scrollbar { display: none; }
 .gallery img {
   width: 200px; height: auto; aspect-ratio: 1320 / 2868; flex: none; scroll-snap-align: start;
-  border-radius: 20px; border: 1.5px solid var(--frame); background: var(--surface);
+  border-radius: 20px; border: 1px solid var(--frame); background: var(--surface);
 }
 /* Arrows: only for a mouse/trackpad pointer — a wheel can't scroll the strip sideways */
 .shots { position: relative; }
@@ -228,7 +228,7 @@ body.has-sticky .footer .wrap { padding-bottom: 110px; }
 .more h2, .faq h2 { margin: 0 0 24px; font-size: 28px; line-height: 1.15; text-align: center; }
 .blocks { display: flex; flex-direction: column; gap: 40px; }
 .block { display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center; }
-.block img { width: 240px; height: auto; border-radius: 22px; border: 1.5px solid var(--frame); box-shadow: 0 18px 40px rgba(0,0,0,.45); }
+.block img { width: 240px; height: auto; border-radius: 22px; border: 1px solid var(--frame); box-shadow: 0 18px 40px rgba(0,0,0,.45); }
 .block h3 { margin: 0 0 8px; font-size: 22px; line-height: 1.2; }
 .block p { margin: 0; color: var(--text-2); max-width: 460px; }
 .faq__list { display: flex; flex-direction: column; gap: 10px; max-width: 760px; margin: 0 auto; }
