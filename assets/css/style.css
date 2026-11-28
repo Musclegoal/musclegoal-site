@@ -141,8 +141,8 @@ h1 em { font-style: normal; color: var(--accent); }
 
 /* Sticky download bar — phones only, appears once the store buttons scroll away */
 .sticky {
-  /* 76px: sits above the "Powered by Netlify" badge (64px tall, bottom right) on the free plan */
-  position: fixed; left: 12px; right: 12px; bottom: calc(76px + env(safe-area-inset-bottom));
+  /* GitHub Pages has no badge: the bar sits at the bottom edge */
+  position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom));
   z-index: 10; height: 72px; padding: 0 10px;
   display: flex; align-items: center; gap: 12px;
   background: var(--surface); border: 1px solid rgba(255, 255, 255, .1); border-radius: 20px;
@@ -160,8 +160,8 @@ h1 em { font-style: normal; color: var(--accent); }
   font-size: 15px; font-weight: 600; display: flex; align-items: center;
 }
 .sticky__btn:hover { color: var(--text); background: #3440D0; }
-.footer .wrap { padding-bottom: 80px; } /* room for the Netlify badge */
-body.has-sticky .footer .wrap { padding-bottom: 170px; }
+.footer .wrap { padding-bottom: 40px; }
+body.has-sticky .footer .wrap { padding-bottom: 110px; }
 
 @media (prefers-reduced-motion: reduce) {
   .sticky, .dots span { transition: none; }
@@ -209,11 +209,11 @@ body.has-sticky .footer .wrap { padding-bottom: 170px; }
   .features { margin-top: 40px; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; max-width: 980px; width: 100%; justify-self: center; }
 
   .footer { margin-top: 24px; }
-  .footer .wrap { flex-direction: row; align-items: center; gap: 32px; padding-top: 24px; padding-bottom: 80px; }
+  .footer .wrap { flex-direction: row; align-items: center; gap: 32px; padding-top: 24px; padding-bottom: 40px; }
   .footer small { margin-left: auto; font-size: 14px; }
 
   .sticky { display: none; }
-  body.has-sticky .footer .wrap { padding-bottom: 80px; }
+  body.has-sticky .footer .wrap { padding-bottom: 40px; }
 }
 
 /* Narrow desktop / laptop: smaller screenshots so the text column keeps its room */
@@ -299,3 +299,7 @@ html { scroll-behavior: smooth; }
 .features-title { grid-area: ftitle; margin: 48px 0 0; text-align: center; font-size: 20px; line-height: 1.2; font-weight: 600; color: var(--text-2); }
 .features-title + .features { margin-top: 16px; }
 @media (min-width: 900px) { .features-title { margin-top: 64px; font-size: 24px; } .features-title + .features { margin-top: 20px; } }
+
+/* Thin grey line between «What’s inside» blocks */
+.block + .block { border-top: 1px solid rgba(255, 255, 255, .1); padding-top: 40px; }
+@media (min-width: 900px) { .block + .block { padding-top: 64px; } }
