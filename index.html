@@ -31,7 +31,7 @@
 <link rel="icon" type="image/png" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/Rubik-Bold.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/style.css?v=12">
+<link rel="stylesheet" href="/assets/css/style.css?v=15">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MuscleGoal">
 <meta property="og:url" content="https://musclegoal.com/">
@@ -184,13 +184,25 @@
     <div class="dots" aria-hidden="true"><span class="is-active"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
   </section>
 
+  <section class="loop" aria-labelledby="loop-title">
+  <h2 id="loop-title">How it works</h2>
+  <ol class="loop__steps">
+    <li><span class="loop__n">1</span><b>Pick an exercise</b><small>from the library or your own</small></li>
+    <li><span class="loop__n">2</span><b>“Start set”</b><small>after a 3-2-1 countdown</small></li>
+    <li><span class="loop__n">3</span><b>Log weight and reps</b><small>volume adds up by itself</small></li>
+    <li><span class="loop__n">4</span><b>Rest on the timer</b><small>a signal, then “Start” again</small></li>
+  </ol>
+  <p class="loop__more">Superset? Open the <a href="#supersets">playlist</a> and switch between exercises: each one keeps its own rest timer.</p>
+</section>
+
+  <h2 class="features-title">And there’s more</h2>
   <ul class="features">
     <li class="feature"><a href="#coach">
       <svg viewBox="0 0 24 24" fill="none" stroke="#8FA0FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg>
       <h2>MG Coach builds your workout</h2>
       <p>Around the muscles that have recovered</p>
     </a></li>
-    <li class="feature"><a href="#timer">
+    <li class="feature"><a href="#supersets">
       <svg viewBox="0 0 24 24" fill="none" stroke="#8FA0FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg>
       <h2>A rest timer for every exercise</h2>
       <p>Sound and vibration, supersets made easy</p>
@@ -213,27 +225,27 @@
   <div class="blocks">
     <article class="block" id="player">
       <img src="/assets/img/shots/en-1.jpg" alt="" width="200" height="435" loading="lazy">
-      <div><h3>Every set under control</h3><p>Log weight and reps as you go. The volume bar shows how much work is already done.</p></div>
+      <div><span class="screen"><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="currentColor" d="M37.5 20c0 .9-.5 1.6-1.2 2.1L13.8 35.9a2.5 2.5 0 0 1-3.8-2.1V6.2a2.5 2.5 0 0 1 3.8-2.1l22.5 13.8c.7.5 1.2 1.2 1.2 2.1z"/></svg>Player</span><h3>Every set under control</h3><p>Log weight and reps as you go. The volume bar shows how much work is already done, and the rest timer tells you with sound and vibration when to start the next set.</p></div>
     </article>
-    <article class="block" id="timer">
+    <article class="block" id="supersets">
       <img src="/assets/img/shots/en-2.jpg" alt="" width="200" height="435" loading="lazy">
-      <div><h3>Rest that stays on track</h3><p>Every exercise has its own rest time. Sound and vibration tell you when to start the next set — supersets included.</p></div>
+      <div><span class="screen"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M11 8h16M11 16h16M11 24h16"/><circle cx="5.5" cy="8" r="1.5" fill="currentColor" stroke="none"/><circle cx="5.5" cy="16" r="1.5" fill="currentColor" stroke="none"/><circle cx="5.5" cy="24" r="1.5" fill="currentColor" stroke="none"/></svg>Playlist</span><h3>Supersets with zero setup</h3><p>Every exercise of the workout is a card in the playlist. Do a set on one, tap “Continue” on another, then go back. Each exercise keeps its own rest timer, so you see how long each muscle has rested. You choose the order.</p></div>
     </article>
     <article class="block" id="goals">
       <img src="/assets/img/shots/en-3.jpg" alt="" width="200" height="435" loading="lazy">
-      <div><h3>Goals for every muscle</h3><p>Pick on a muscle figure what you want to build and set how many sets each muscle should get per week.</p></div>
+      <div><span class="screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg>My goals</span><h3>Goals for every muscle</h3><p>Pick on a muscle figure what you want to build and set how many sets each muscle should get per week.</p></div>
     </article>
     <article class="block" id="coach">
       <img src="/assets/img/shots/en-5.jpg" alt="" width="200" height="435" loading="lazy">
-      <div><h3>Your next workout in seconds</h3><p>MG Coach picks exercises for the muscles that have recovered and takes the number of sets from your own history.</p></div>
+      <div><span class="screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg>MG Coach</span><h3>Your next workout in seconds</h3><p>MG Coach picks exercises for the muscles that have recovered and takes the number of sets from your own history.</p></div>
     </article>
     <article class="block" id="plan">
       <img src="/assets/img/shots/en-6.jpg" alt="" width="200" height="435" loading="lazy">
-      <div><h3>Plan vs. done, every week</h3><p>See how many sets each muscle got this week against your goal.</p></div>
+      <div><span class="screen"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="4" y="10" width="4" height="10" rx="1.5"/><rect x="10" y="4" width="4" height="16" rx="1.5"/><rect x="16" y="13" width="4" height="7" rx="1.5"/></svg>Workout review</span><h3>Plan vs. done, every week</h3><p>See how many sets each muscle got this week against your goal.</p></div>
     </article>
     <article class="block" id="volume">
       <img src="/assets/img/shots/en-8.jpg" alt="" width="200" height="435" loading="lazy">
-      <div><h3>See how much work you really did</h3><p>Volume is weight × reps over all sets. Compare it with your usual for each exercise — more, the same or less — even when the top weight didn’t change. Personal records are saved too.</p></div>
+      <div><span class="screen"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="4" y="10" width="4" height="10" rx="1.5"/><rect x="10" y="4" width="4" height="16" rx="1.5"/><rect x="16" y="13" width="4" height="7" rx="1.5"/></svg>Performance</span><h3>See how much work you really did</h3><p>Volume is weight × reps over all sets. Compare it with your usual for each exercise — more, the same or less — even when the top weight didn’t change. Personal records are saved too.</p></div>
     </article>
   </div>
 </section>
@@ -273,6 +285,6 @@
   <a class="sticky__btn" href="#download">Download</a>
 </div>
 
-<script src="/assets/js/main.js?v=12" defer></script>
+<script src="/assets/js/main.js?v=15" defer></script>
 </body>
 </html>

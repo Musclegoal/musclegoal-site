@@ -15,7 +15,7 @@
 <link rel="icon" type="image/png" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/Rubik-Bold.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/style.css?v=12">
+<link rel="stylesheet" href="/assets/css/style.css?v=15">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MuscleGoal">
 <meta property="og:url" content="https://musclegoal.com/ru/">
@@ -168,13 +168,25 @@
     <div class="dots" aria-hidden="true"><span class="is-active"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
   </section>
 
+  <section class="loop" aria-labelledby="loop-title">
+  <h2 id="loop-title">Как это работает</h2>
+  <ol class="loop__steps">
+    <li><span class="loop__n">1</span><b>Выберите упражнение</b><small>из библиотеки или своё</small></li>
+    <li><span class="loop__n">2</span><b>«Начать подход»</b><small>после отсчёта 3-2-1</small></li>
+    <li><span class="loop__n">3</span><b>Запишите вес и повторы</b><small>объём посчитается сам</small></li>
+    <li><span class="loop__n">4</span><b>Отдых по таймеру</b><small>сигнал — и снова «Начать»</small></li>
+  </ol>
+  <p class="loop__more">Суперсет? Откройте <a href="#supersets">плейлист</a> и переходите между упражнениями: у каждого свой таймер отдыха.</p>
+</section>
+
+  <h2 class="features-title">А ещё</h2>
   <ul class="features">
     <li class="feature"><a href="#coach">
       <svg viewBox="0 0 24 24" fill="none" stroke="#8FA0FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg>
       <h2>MG Coach соберёт тренировку</h2>
       <p>Под мышцы, которые восстановились</p>
     </a></li>
-    <li class="feature"><a href="#timer">
+    <li class="feature"><a href="#supersets">
       <svg viewBox="0 0 24 24" fill="none" stroke="#8FA0FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg>
       <h2>Таймер отдыха у каждого упражнения</h2>
       <p>Звук и вибрация, суперсеты</p>
@@ -192,32 +204,33 @@
   </ul>
 </main>
 
+
 <section class="more wrap" aria-labelledby="inside">
   <h2 id="inside">Что внутри</h2>
   <div class="blocks">
     <article class="block" id="player">
       <img src="/assets/img/shots/ru-1.jpg" alt="" width="200" height="435" loading="lazy">
-      <div><h3>Каждый подход под контролем</h3><p>Записывайте вес и повторы прямо по ходу. Полоса объёма показывает, сколько работы уже сделано.</p></div>
+      <div><span class="screen"><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="currentColor" d="M37.5 20c0 .9-.5 1.6-1.2 2.1L13.8 35.9a2.5 2.5 0 0 1-3.8-2.1V6.2a2.5 2.5 0 0 1 3.8-2.1l22.5 13.8c.7.5 1.2 1.2 1.2 2.1z"/></svg>Плеер</span><h3>Каждый подход под контролем</h3><p>Записывайте вес и повторы прямо по ходу. Полоса объёма показывает, сколько работы уже сделано, а таймер отдыха звуком и вибрацией подскажет, когда начинать следующий подход.</p></div>
     </article>
-    <article class="block" id="timer">
+    <article class="block" id="supersets">
       <img src="/assets/img/shots/ru-2.jpg" alt="" width="200" height="435" loading="lazy">
-      <div><h3>Отдых без залипания в телефоне</h3><p>У каждого упражнения своё время отдыха. Звук и вибрация подскажут, когда начинать следующий подход, — и в суперсетах тоже.</p></div>
+      <div><span class="screen"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M11 8h16M11 16h16M11 24h16"/><circle cx="5.5" cy="8" r="1.5" fill="currentColor" stroke="none"/><circle cx="5.5" cy="16" r="1.5" fill="currentColor" stroke="none"/><circle cx="5.5" cy="24" r="1.5" fill="currentColor" stroke="none"/></svg>Плейлист</span><h3>Суперсеты без настройки</h3><p>Все упражнения тренировки — карточками в плейлисте. Сделали подход на одном, нажали «Продолжить» на другом — и обратно. У каждого упражнения свой таймер отдыха, поэтому видно, сколько отдыхает каждая мышца. Порядок выбираете сами.</p></div>
     </article>
     <article class="block" id="goals">
       <img src="/assets/img/shots/ru-3.jpg" alt="" width="200" height="435" loading="lazy">
-      <div><h3>Цели по каждой мышце</h3><p>Отметьте на фигуре, какие мышцы растить, и задайте, сколько подходов в неделю нужно каждой.</p></div>
+      <div><span class="screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg>Мои цели</span><h3>Цели по каждой мышце</h3><p>Отметьте на фигуре, какие мышцы растить, и задайте, сколько подходов в неделю нужно каждой.</p></div>
     </article>
     <article class="block" id="coach">
       <img src="/assets/img/shots/ru-5.jpg" alt="" width="200" height="435" loading="lazy">
-      <div><h3>Следующая тренировка — за секунды</h3><p>MG Coach подберёт упражнения на восстановившиеся мышцы, а число подходов возьмёт из вашей истории.</p></div>
+      <div><span class="screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg>MG Coach</span><h3>Следующая тренировка — за секунды</h3><p>MG Coach подберёт упражнения на восстановившиеся мышцы, а число подходов возьмёт из вашей истории.</p></div>
     </article>
     <article class="block" id="plan">
       <img src="/assets/img/shots/ru-6.jpg" alt="" width="200" height="435" loading="lazy">
-      <div><h3>План-факт каждую неделю</h3><p>Видно, сколько подходов получила каждая мышца за неделю по сравнению с целью.</p></div>
+      <div><span class="screen"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="4" y="10" width="4" height="10" rx="1.5"/><rect x="10" y="4" width="4" height="16" rx="1.5"/><rect x="16" y="13" width="4" height="7" rx="1.5"/></svg>Анализ тренировок</span><h3>План-факт каждую неделю</h3><p>Видно, сколько подходов получила каждая мышца за неделю по сравнению с целью.</p></div>
     </article>
     <article class="block" id="volume">
       <img src="/assets/img/shots/ru-8.jpg" alt="" width="200" height="435" loading="lazy">
-      <div><h3>Сколько работы вы сделали на самом деле</h3><p>Объём — это вес × повторы по всем подходам. Сравните его с вашим «обычно» по упражнению: больше, так же или меньше — даже если рабочий вес не менялся. Рекорды тоже сохраняются.</p></div>
+      <div><span class="screen"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="4" y="10" width="4" height="10" rx="1.5"/><rect x="10" y="4" width="4" height="16" rx="1.5"/><rect x="16" y="13" width="4" height="7" rx="1.5"/></svg>Показатели</span><h3>Сколько работы вы сделали на самом деле</h3><p>Объём — это вес × повторы по всем подходам. Сравните его с вашим «обычно» по упражнению: больше, так же или меньше — даже если рабочий вес не менялся. Рекорды тоже сохраняются.</p></div>
     </article>
   </div>
 </section>
@@ -257,6 +270,6 @@
   <a class="sticky__btn" href="#download">Скачать</a>
 </div>
 
-<script src="/assets/js/main.js?v=12" defer></script>
+<script src="/assets/js/main.js?v=15" defer></script>
 </body>
 </html>
