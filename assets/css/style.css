@@ -303,3 +303,7 @@ html { scroll-behavior: smooth; }
 /* Thin grey line between «What’s inside» blocks */
 .block + .block { border-top: 1px solid rgba(255, 255, 255, .1); padding-top: 40px; }
 @media (min-width: 900px) { .block + .block { padding-top: 64px; } }
+
+/* Tiles share rows (icon / title / text), so short titles leave a gap and every grey line starts at one height */
+.feature { display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 10px; align-content: start; }
+.feature > a { display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 10px; align-content: start; }
