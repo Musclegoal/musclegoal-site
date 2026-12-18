@@ -26,7 +26,7 @@ People who go to the gym regularly, train without a coach and want to build musc
 - [Google Play](https://play.google.com/store/apps/details?id=com.muscle_goal)
 - [Privacy Policy](https://server.musclegoal.com/privacy-policy/)
 - [Delete account](https://server.musclegoal.com/delete-account/)
-- Support: support@musclegoal.com
+- Support: admin@musclegoal.com
 
 ## На русском
 
