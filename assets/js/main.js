@@ -24,6 +24,17 @@
     // Any other device keeps href="#download" and scrolls back up to both buttons.
   }
 
+  // On a phone every store button goes through AppsFlyer OneLink, so installs from the site
+  // are counted as media source "website" (campaign site_en / site_ru). OneLink itself sends
+  // iPhone to the App Store and Android to Google Play. A computer keeps the direct store links.
+  if (isAndroid || isIOS) {
+    var onelink = document.documentElement.lang === "ru"
+      ? "https://musclegoal.onelink.me/Jzx9/site-ru"
+      : "https://musclegoal.onelink.me/Jzx9/site-en";
+    document.querySelectorAll(".stores .badge").forEach(function (a) { a.href = onelink; });
+    if (btn) btn.href = onelink;
+  }
+
   // Show the bar only while the store buttons are off screen.
   var sticky = document.querySelector(".sticky");
   var stores = document.getElementById("download");
